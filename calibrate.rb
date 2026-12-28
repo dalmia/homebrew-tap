@@ -5,20 +5,20 @@
 class Calibrate < Formula
   desc "Calibrate Public API: Programmatic API for CI/automation. Pass your key in the `X-API-Key` header."
   homepage "https://github.com/dalmia/calibrate-cli"
-  version "0.0.126"
+  version "0.0.127"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dalmia/calibrate-cli/releases/download/v0.0.126/calibrate-cli_Darwin_x86_64.tar.gz"
-      sha256 "1e652dce1a094a376907aa3aed55b4a3f65edbb9f5a3d7d1b91b6bff15cbdfd1"
+      url "https://github.com/dalmia/calibrate-cli/releases/download/v0.0.127/calibrate-cli_Darwin_x86_64.tar.gz"
+      sha256 "1983bcf8dbd69aa485a0d02ddfc5cb71eaa6eeadd3412854e57cb8100d43d6ed"
 
       define_method(:install) do
         bin.install "calibrate"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dalmia/calibrate-cli/releases/download/v0.0.126/calibrate-cli_Darwin_arm64.tar.gz"
-      sha256 "9a5697b629779b433c23e35db3bbcf28aa851ef7396a77f0a6f60cfaf924569c"
+      url "https://github.com/dalmia/calibrate-cli/releases/download/v0.0.127/calibrate-cli_Darwin_arm64.tar.gz"
+      sha256 "7ef60c7a852f27e290e9bf80e4d99e35b28d0025669f2b3e1ea1e75675c64c3e"
 
       define_method(:install) do
         bin.install "calibrate"
@@ -28,15 +28,15 @@ class Calibrate < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dalmia/calibrate-cli/releases/download/v0.0.126/calibrate-cli_Linux_x86_64.tar.gz"
-      sha256 "41dd772db88c2bfe7a7eb3fbf75e04cf1cc7222a89cc9d99ccbdcc3f1a096d52"
+      url "https://github.com/dalmia/calibrate-cli/releases/download/v0.0.127/calibrate-cli_Linux_x86_64.tar.gz"
+      sha256 "5810b6fe09de072eaee0d414f116723849cbb6106692c6ce9c2caeb3e8cb2db8"
       define_method(:install) do
         bin.install "calibrate"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dalmia/calibrate-cli/releases/download/v0.0.126/calibrate-cli_Linux_arm64.tar.gz"
-      sha256 "67d456d48367eb137b9abdfa89e9864cfc168875be4eb1e5be5f5f178c050471"
+      url "https://github.com/dalmia/calibrate-cli/releases/download/v0.0.127/calibrate-cli_Linux_arm64.tar.gz"
+      sha256 "9178f05f9d1aea3134747d198519194c52ad69df2297e6125a9e7611dd9b9777"
       define_method(:install) do
         bin.install "calibrate"
       end
